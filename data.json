@@ -1,0 +1,47 @@
+[
+  {
+    "name": "modiji",
+    "age": 45,
+    "Phone": 651515,
+    "email": "fhctfth5",
+    "pin": 4561,
+    "accountNo": "686_kZ",
+    "balance": 0
+  },
+  {
+    "name": "harsh",
+    "age": 211,
+    "Phone": 4545454,
+    "Email": "sorav@123",
+    "pin": 4561,
+    "accountNo": "82Da8$",
+    "Balance": 200
+  },
+  {
+    "name": "yash",
+    "age": 25,
+    "Phone": 45135115,
+    "Email": "yash@1234",
+    "pin": 1234,
+    "accountNo": "rw147!",
+    "Balance": 0
+  },
+  {
+    "name": "yash",
+    "age": 23,
+    "Phone": "45454545",
+    "Email": "aaa@123",
+    "pin": 1234,
+    "accountNo": "1*3o2t",
+    "Balance": 0
+  },
+  {
+    "name": "Yash Rajpoot",
+    "age": 20,
+    "Phone": "4545545454",
+    "Email": "yrajpoot104@gmail.com",
+    "pin": 1234,
+    "accountNo": "E7$0z6",
+    "Balance": 0
+  }
+]
